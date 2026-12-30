@@ -24,7 +24,7 @@ jobs:
 
       - name: Build LearnCpp Book
         run: |
-          git clone https://github.com
+          git clone https://github.com/stevenmz/learncpp_makebook.git
           cd learncpp_makebook
           pip install -r requirements.txt
           python3 learncpp_makebook.py --format epub3 --output ../learncpp.epub
